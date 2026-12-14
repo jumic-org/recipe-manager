@@ -13,7 +13,7 @@
     "@recipe-manager/shared": "workspace:*"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.0",
+    "@types/aws-lambda": "^8.10.165",
     "@types/node": "^22.0.0",
     "dynamodb-local": "^0.0.38",
     "typescript": "^5.9.0",
